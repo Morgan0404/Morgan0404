@@ -1,7 +1,6 @@
 # About Me:
-Currently working as Computer science Bsc student at University of exeter in my third year<br>looking to collaborate on software devlopment projects or front end projects<br> I’m looking for help with getting industrial experience in the software development sector<br> I’m currently learning react js <br>
-
-
+𝗖𝗼𝗺𝗽𝘂𝘁𝗲𝗿 𝗦𝗰𝗶𝗲𝗻𝗰𝗲 𝗚𝗿𝗮𝗱𝘂𝗮𝘁𝗲 | 𝗣𝗿𝗶𝗰𝗶𝗻𝗴 𝗔𝗻𝗮𝗹𝘆𝘀𝘁 | 𝗔𝗜, 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻 & 𝗗𝗮𝘁𝗮
+Computer Science graduate from the 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 𝗼𝗳 𝗘𝘅𝗲𝘁𝗲𝗿 , currently working as a 𝗣𝗿𝗶𝗰𝗶𝗻𝗴 𝗔𝗻𝗮𝗹𝘆𝘀𝘁 𝗮𝘁 𝘁𝗵𝗲 𝗔𝗔, combining analytical problem-solving, technology and commercial thinking to support pricing performance and business decision-making.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/morgan-james-09092b295) 
 
